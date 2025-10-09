@@ -109,7 +109,8 @@ padding: 10px 20px;
 nav .sign-up{
 border-radius: 6px;
 padding: 10px 20px;
-
+background: var(--brand-primary);
 }
 
 /* Navber Css End */
+
